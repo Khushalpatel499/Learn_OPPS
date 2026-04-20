@@ -1,0 +1,97 @@
+1. it is a specialf function
+2. it is a special method that automatically invoked when ever we created new object.
+3. it work is to intiaze the object automatically
+4. class doesn't occupied any space in memory but object occupy space in memory.
+5. if we do not create constructor then c++ automatically create constructor by defualt
+6. either programmer create constructor or compiler create constructor.
+
+IMP: some rule of constructor
+
+1. Same name as class
+2. there is not return type of constructor(not void ,string,bool,float nothing return type)
+3. we can initialize some data member value before.
+4. constructor only called once(automatically) at object creation.
+5. constructor always should be public becasue it is called in main fuction when create object.
+6. as we know class don't take memory so when constructor is called then memory allocation happen for object.
+
+
+1. There are three type of constructor:
+ a. non parmeterized constructor.
+ b. parmeterized constructor
+ c. copy constructor
+
+7. in a class there are multiple constructor but they should have different paramters.
+
+IMP:
+
+1. the pheonomena where the name of constructor is same but the type is different is called  constructor  overloading.
+
+2. constructor overloading is example of the Polymorphism.
+
+
+IMP:
+
+# this pointer.
+
+1. it is a special pointer that point to the current object.
+
+why we need this?
+
+ex:  class Teacher {
+    string name;
+public:
+    Teacher(string name) {
+        name = name;  
+    }
+};
+
+// here paramter name = paramter name
+
+a. now here is problem name of left side is class member and name on right side is paramter so it is confusion.
+b. to solve this we use this-> name = name;
+
+Teacher(string name) {
+    this->name = name;
+}
+// here member name = paramter name
+
+c. this is pointer to current object.
+
+
+d. modern way:
+Teacher(string name) : name(name) {}
+
+e. -> is replacement of (*this).prop
+
+
+
+#Copy constructor:
+
+1. as name it is create copy of object properties and give us.
+
+2. it is a special constructor (defualt) used to copy properites of one object into an0ther.
+
+
+# there are two type of copies:
+
+1. shollow copy: what evver we created defualt or we created defualt all are shallow copy
+means copies all the member values from one object to another
+ normally there is no issue in shallow copy but when we allocate dynamic memory then it can issue (using new or pointer)
+
+normally memory allocation is in stack memory ( means every function are in stack memeory )
+
+dynamic memory like new int[5] this memory allocate on runtime while gnerally are static get in compile time
+
+dynamic memory allocation is in special area of memory that is called heap here it is allocated
+
+why we need deep copy?
+ans: suppose we created a class and they have some member and now instead of static allocation we create a data member is pointer now create a defualt constructor and call the object from main so now it store the pointer address for that parmeter and create one more object using copy constructor so the copy one is also store the same adddreess now for copy object we can the value of that pointer points so now what happen when we see the first object it value also change so that whay we need the deep copy.
+
+
+2. deep copy:
+
+ a. for deep copy we have to write constructor by our self it doesn't deep defualt constructor for deep copy.
+ b. so in deep copy constructor we create the copy of dynamic allocate memory also.
+ c. not only copies the member function values but also makes copies of any dynamic allocated memory that the member points to.
+
+

@@ -1,0 +1,17 @@
+1. objects are entities(anything) in real world.
+2. class is blueprint of this entity ( means it show how object look like), class can be group of object.
+3. method is nothing but a function that is written in a class.
+4. if we create variable for same thing again and again to do same thing it is waste and we can't refuse the code.
+5. it is bad programming so we used the opps concept of the class we create a common blue print.
+
+
+
+#syntax:
+
+1.  class class_name{};
+2. in this class we wirte our properties and methods.
+3. member function are method of the class.
+4. if we want to access properties for any object we used the . operator.
+
+imp::
+5. when ever we study class and object only properties and member function defining is not enough we also have to define access modifiers.

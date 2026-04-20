@@ -1,0 +1,14 @@
+1. OOPs have four  major pillers:
+
+a. Encapsulation.
+b. Abstraction
+c. inheritance
+d. Polymorphism
+
+# Encapsulation:
+
+a. make a capsule of some data or properites and member function and this capsule is called class.
+b. Encapsulation is wrapping up of data and member function in a single unit called class.
+ 
+c. now this concept help our in data hidding(imp information or sensitive information to be hide).
+d. so what ever is sensitive information use private access modifiers.

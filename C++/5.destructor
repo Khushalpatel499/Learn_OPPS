@@ -1,0 +1,10 @@
+1. it is opposite of constructor.
+2. like constructor work is to give memory to object while destructor work is to deallocate the memory.
+3. automatically compiler create destructor for us .
+4. it will automatically destructor after main function is finished.
+5. it only deallocate the static memory .
+6. so as we know for dynamic allocation of memory we use new so for deallocate we use delete.
+7. destructor as the same name as class .
+ex: ~Student(){}
+
+8. it only free normal memory not dynamic memory

@@ -1,0 +1,29 @@
+1. it is a imp keyword we have total three:
+
+a. private: data and methods are accessible inside class
+b. public: data and methods are accessible to everyone.
+c. protected: data and methods accessible inside class and to its dervied class.
+
+
+
+IMP:
+
+1. by defualt everything is private in c++.
+
+2. how to expecitaly show the type :
+ex: class Teacher{
+    private:
+      string name;
+      string dept;
+      string subj;
+
+      void changeDept(string newDept){
+        dept=newDept;
+      }
+};
+
+
+3. we will see protected in detail in inheritance concept(one class send properties to different class)
+
+
+4. suppose still sometime we have to give access to protected data to main function or other class so we will not give direct access for that we can create some special function and make them public. 

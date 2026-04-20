@@ -1,0 +1,39 @@
+1. it is one of  four pillar of oops
+2. in general we can say that passing the qualities of parent to child is called inheritance.
+3. suppose a class A is passing some properties to class B then we called this process inheritance and class B inherit properties from Class A
+4. here class A is parent class or base class and class B is derived class or child class.
+
+defination: when properites and member functions of base class are passed on to the derived class.
+
+5. it is used becuase of code reufalbility.
+
+
+ex: class derived_class_name : access_modifier base class name{};
+
+
+IMP:
+
+1. suppose we create the child class object then first it class base class constructor then it call the derived class constructor
+2. in destructor it is reverse first deallocate child class memeory than parent memory.
+
+
+#Modes of inheritance:
+
+1. private mode 2. protected 3.public
+
+
+1. in parent class never private member inherite it never inhertie in deriveed class of public,private,and protected.
+2. in parent class if public mode then it inherte in every derived class if derived is private then that property is private same for protected then it will be protected and same for public it will be public.
+3. no suppose we want to some porperites and we don't want to give them to acces to outside of class and only inherite then we make it as protected.
+
+4. so if base class member are portected then in child class if child class is private then this method are also private , if child class is protected then it is also protected if child class is public then it is protected.
+
+
+
+#Type of inheritance:
+
+1. single inheritance: passing properties from one parent to one child
+2. multi level inheritance: it have multiple level of inheritance
+3. mutiple inheritance: when a single child class inherit the multiple parent class properties.
+4. hierarchial inheritance: from single parent class their is multiple child class is inherit.
+5. hybrid inheritance: it is mixture of all type of inhertience.
