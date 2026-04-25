@@ -25,7 +25,7 @@ int main(){
 
     t1.name="khushal";
     t1.subject ="C++";
-    t1.dept ="CSE";
+    t1.dept ="CSE"; 
     cout<<t1.name<<endl;
 
     return 0;
