@@ -1,0 +1,14 @@
+1. we can use static in two way:
+  a. with variables   b. with object.
+
+
+a. static variables:
+
+any variable that is made static in a fucntion are created and intialised once for the lifetime of the program in fucntion.
+
+static variable in a class are create and initialised once. they are shared by all the object of the class.
+
+
+b. static object:
+
+the object which make static are exist liftime  of the program.

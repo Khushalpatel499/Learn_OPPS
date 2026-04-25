@@ -1,0 +1,34 @@
+1. it is made of two words ploy(multiple) ,morph(form).
+2. is the ability of objects to take on different forms or behave in different ways depenidng on the context in which they are used.
+ex: consturctor overloading.(suppose we create two construtor one is paramterised and other is non parmaterized so when we call the objecct from the main class depending on context means paramter it called which constructor to call or which not)
+3. ploymorphism means we define multiple thinks but we how which one will  called.(beccause internally context matter more   )
+
+4. there are two types:
+
+ a. compile time Polymorphism. (we know it on compile time) ex: constructor overloading. (it happen statically )
+ b. runtime Polymorphism.
+
+
+
+# Complie time ploymorphism:
+
+a. function overloading: in a single class if there is same name of function but the paramter is different.(no of paramter different or type of paramter is different.) ( return type can be same or different not effect)
+b. operator overloading: use same operator in multiple way
+
+#runtime Polymorphism:(dynamic ploymorphism)
+
+1. function ovverriding:(it depends on inheritence): parent and child contain the same function wiht different implementation. so now it depend on which class object we created. it will decide on runtime. so which class objecct we made that class function is called.
+in that case the parent class function is said to be ovveridden means parent class function is override by child class function.
+
+
+ImP: overloading means create same function in a single class while overriding means inheritance
+
+2. virtual functions: if we write virtual in fornt of any function then it is virtaul function.
+it is a memeber function that you expect to be redefind in derivedclass.
+
+
+properties of virtual function:
+
+a. they are dynamic in nature;
+b. defined by keyword "virtual" inside the base class and are always declared with base class and ovveriiden in a child class.
+c. a virtual function is called during runtime.

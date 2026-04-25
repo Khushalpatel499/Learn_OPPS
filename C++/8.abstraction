@@ -1,0 +1,23 @@
+1. hidding all unnecessary detail and showing only the important parts.
+2. the easy way to implement absrtation is using access modifier.
+
+3. so using access modifier or access specifier we make unneccessary detail or sensitive detail we make it private. and the imprtant think that we want to show people we make them public.
+and we want to make some private but want to inherite make them protected.
+
+4. using absract classes:
+we we create any class and write abstract keyword in front of it then it make it absract class.
+abstract meaning in english is only imagination so as we know class work is to create object but the absract class never create any object.
+this class are make blue print of other class.
+an abstract class is only made for inheritance.
+so abstract classes are blue print for other classes.
+
+
+Imp: instnace means object.
+they cannot be instantiated(cannot create object) and are meant to be inherited.
+absract classed are typicalled use to define an interface(layout blue print) for dervied classes.
+
+
+#pure virtual function:
+the virtual function which value is 0 is called pure virtual function.
+ex: virtual void draw()=0;
+and which ever class contain pure virtual function is made automatically abstract class. 
